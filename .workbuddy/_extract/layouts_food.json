@@ -1,0 +1,2696 @@
+[
+  [
+    {
+      "id": "2:279",
+      "name": "04 食录",
+      "type": "FRAME",
+      "bounds": {
+        "x": 1425,
+        "y": 0,
+        "width": 375,
+        "height": 812
+      },
+      "clipsContent": true,
+      "children": [
+        {
+          "id": "2:280",
+          "name": "状态栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1425,
+            "y": 0,
+            "width": 375,
+            "height": 40
+          },
+          "clipsContent": true,
+          "problems": {
+            "warning": [
+              "overlaps with \"时间\" (2:281)",
+              "overlaps with \"信号\" (2:282)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"时间\" (2:281)",
+              "relatedNodeId": "2:281",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"信号\" (2:282)",
+              "relatedNodeId": "2:282",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:281",
+          "name": "时间",
+          "type": "TEXT",
+          "bounds": {
+            "x": 1449,
+            "y": 12,
+            "width": 60,
+            "height": 19
+          },
+          "problems": {
+            "warning": [
+              "overlaps with \"状态栏\" (2:280)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"状态栏\" (2:280)",
+              "relatedNodeId": "2:280",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:282",
+          "name": "信号",
+          "type": "TEXT",
+          "bounds": {
+            "x": 1725,
+            "y": 12,
+            "width": 50,
+            "height": 17
+          },
+          "problems": {
+            "warning": [
+              "overlaps with \"状态栏\" (2:280)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"状态栏\" (2:280)",
+              "relatedNodeId": "2:280",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:283",
+          "name": "顶栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1425,
+            "y": 40,
+            "width": 375,
+            "height": 52
+          },
+          "clipsContent": true,
+          "problems": {
+            "warning": [
+              "overlaps with \"品牌\" (2:284)",
+              "overlaps with \"右上角内容切换\" (2:285)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"品牌\" (2:284)",
+              "relatedNodeId": "2:284",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"右上角内容切换\" (2:285)",
+              "relatedNodeId": "2:285",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:284",
+          "name": "品牌",
+          "type": "TEXT",
+          "bounds": {
+            "x": 1441,
+            "y": 53,
+            "width": 100,
+            "height": 28
+          },
+          "problems": {
+            "warning": [
+              "overlaps with \"顶栏\" (2:283)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"顶栏\" (2:283)",
+              "relatedNodeId": "2:283",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:285",
+          "name": "右上角内容切换",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1615,
+            "y": 48,
+            "width": 169,
+            "height": 36
+          },
+          "clipsContent": true,
+          "layoutMode": "HORIZONTAL",
+          "children": [
+            {
+              "id": "2:286",
+              "name": "探店记选中",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1618.5,
+                "y": 51,
+                "width": 80,
+                "height": 30
+              },
+              "clipsContent": true,
+              "layoutMode": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "2:288",
+                  "name": "探店记文字",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1618.5,
+                    "y": 57.5,
+                    "width": 80,
+                    "height": 17
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:287",
+              "name": "自制谱未选",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1700.5,
+                "y": 51,
+                "width": 80,
+                "height": 30
+              },
+              "clipsContent": true,
+              "layoutMode": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "2:289",
+                  "name": "自制谱文字",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1700.5,
+                    "y": 57.5,
+                    "width": 80,
+                    "height": 17
+                  }
+                }
+              ]
+            }
+          ],
+          "problems": {
+            "warning": [
+              "overlaps with \"顶栏\" (2:283)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"顶栏\" (2:283)",
+              "relatedNodeId": "2:283",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:290",
+          "name": "置顶搜索栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1425,
+            "y": 152,
+            "width": 375,
+            "height": 52
+          },
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "2:291",
+              "name": "搜索框",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 159,
+                "width": 343,
+                "height": 38
+              },
+              "clipsContent": true,
+              "problems": {
+                "warning": [
+                  "overlaps with \"搜索占位\" (2:292)"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "SIBLING_OVERLAP",
+                  "message": "overlaps with \"搜索占位\" (2:292)",
+                  "relatedNodeId": "2:292",
+                  "severity": "warning"
+                }
+              ]
+            },
+            {
+              "id": "2:292",
+              "name": "搜索占位",
+              "type": "TEXT",
+              "bounds": {
+                "x": 1457,
+                "y": 168,
+                "width": 240,
+                "height": 19
+              },
+              "problems": {
+                "warning": [
+                  "overlaps with \"搜索框\" (2:291)"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "SIBLING_OVERLAP",
+                  "message": "overlaps with \"搜索框\" (2:291)",
+                  "relatedNodeId": "2:291",
+                  "severity": "warning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2:293",
+          "name": "食录卡片 0",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1441,
+            "y": 212,
+            "width": 343,
+            "height": 130
+          },
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "2:294",
+              "name": "封面 0",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 212,
+                "width": 343,
+                "height": 52
+              },
+              "clipsContent": true,
+              "problems": {
+                "warning": [
+                  "large empty region at 1513,212 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "LARGE_EMPTY_AREA",
+                  "message": "large empty region at 1513,212 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect",
+                  "detail": {
+                    "localBounds": {
+                      "x": 72,
+                      "y": 0,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "absoluteBounds": {
+                      "x": 1513,
+                      "y": 212,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "areaRatio": 0.7900874614715576,
+                    "cause": "OversizedContainer"
+                  },
+                  "severity": "warning"
+                }
+              ],
+              "children": [
+                {
+                  "id": "2:295",
+                  "name": "分类角标 0",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 222,
+                    "width": 60,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:296",
+              "name": "信息 0",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 264,
+                "width": 343,
+                "height": 78
+              },
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:297",
+                  "name": "标题 0",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 276,
+                    "width": 310,
+                    "height": 20
+                  }
+                },
+                {
+                  "id": "2:298",
+                  "name": "时间地点 0",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 299,
+                    "width": 310,
+                    "height": 14
+                  }
+                },
+                {
+                  "id": "2:299",
+                  "name": "心情合集 0",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 316,
+                    "width": 310,
+                    "height": 14
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2:300",
+          "name": "食录卡片 1",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1441,
+            "y": 350,
+            "width": 343,
+            "height": 130
+          },
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "2:301",
+              "name": "封面 1",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 350,
+                "width": 343,
+                "height": 52
+              },
+              "clipsContent": true,
+              "problems": {
+                "warning": [
+                  "large empty region at 1513,350 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "LARGE_EMPTY_AREA",
+                  "message": "large empty region at 1513,350 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect",
+                  "detail": {
+                    "localBounds": {
+                      "x": 72,
+                      "y": 0,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "absoluteBounds": {
+                      "x": 1513,
+                      "y": 350,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "areaRatio": 0.7900874614715576,
+                    "cause": "OversizedContainer"
+                  },
+                  "severity": "warning"
+                }
+              ],
+              "children": [
+                {
+                  "id": "2:302",
+                  "name": "分类角标 1",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 360,
+                    "width": 60,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:303",
+              "name": "信息 1",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 402,
+                "width": 343,
+                "height": 78
+              },
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:304",
+                  "name": "标题 1",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 414,
+                    "width": 310,
+                    "height": 20
+                  }
+                },
+                {
+                  "id": "2:305",
+                  "name": "时间地点 1",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 437,
+                    "width": 310,
+                    "height": 14
+                  }
+                },
+                {
+                  "id": "2:306",
+                  "name": "心情合集 1",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 454,
+                    "width": 310,
+                    "height": 14
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2:307",
+          "name": "食录卡片 2",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1441,
+            "y": 488,
+            "width": 343,
+            "height": 130
+          },
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "2:308",
+              "name": "封面 2",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 488,
+                "width": 343,
+                "height": 52
+              },
+              "clipsContent": true,
+              "problems": {
+                "warning": [
+                  "large empty region at 1513,488 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "LARGE_EMPTY_AREA",
+                  "message": "large empty region at 1513,488 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect",
+                  "detail": {
+                    "localBounds": {
+                      "x": 72,
+                      "y": 0,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "absoluteBounds": {
+                      "x": 1513,
+                      "y": 488,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "areaRatio": 0.7900874614715576,
+                    "cause": "OversizedContainer"
+                  },
+                  "severity": "warning"
+                }
+              ],
+              "children": [
+                {
+                  "id": "2:309",
+                  "name": "分类角标 2",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 498,
+                    "width": 60,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:310",
+              "name": "信息 2",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 540,
+                "width": 343,
+                "height": 78
+              },
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:311",
+                  "name": "标题 2",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 552,
+                    "width": 310,
+                    "height": 20
+                  }
+                },
+                {
+                  "id": "2:312",
+                  "name": "时间地点 2",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 575,
+                    "width": 310,
+                    "height": 14
+                  }
+                },
+                {
+                  "id": "2:313",
+                  "name": "心情合集 2",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1453,
+                    "y": 592,
+                    "width": 310,
+                    "height": 14
+                  }
+                }
+              ]
+            }
+          ],
+          "problems": {
+            "warning": [
+              "overlaps with \"悬浮新建\" (2:343)",
+              "overlaps with \"加号文字\" (2:344)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"悬浮新建\" (2:343)",
+              "relatedNodeId": "2:343",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"加号文字\" (2:344)",
+              "relatedNodeId": "2:344",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:314",
+          "name": "置顶分类栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1425,
+            "y": 92,
+            "width": 375,
+            "height": 60
+          },
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "2:316",
+              "name": "分类标题",
+              "type": "TEXT",
+              "bounds": {
+                "x": 1441,
+                "y": 98,
+                "width": 180,
+                "height": 16
+              }
+            },
+            {
+              "id": "2:317",
+              "name": "新建分类",
+              "type": "TEXT",
+              "bounds": {
+                "x": 1690,
+                "y": 98,
+                "width": 94,
+                "height": 16
+              }
+            },
+            {
+              "id": "2:318",
+              "name": "分类行",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 118,
+                "width": 343,
+                "height": 34
+              },
+              "clipsContent": true,
+              "layoutMode": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "2:319",
+                  "name": "分类标签 0",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1441,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:320",
+                      "name": "分类文字 0",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1443,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2:321",
+                  "name": "分类标签 1",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1499,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:322",
+                      "name": "分类文字 1",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1501,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2:323",
+                  "name": "分类标签 2",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1557,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:324",
+                      "name": "分类文字 2",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1559,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2:325",
+                  "name": "分类标签 3",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1615,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:326",
+                      "name": "分类文字 3",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1617,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2:327",
+                  "name": "分类标签 4",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1673,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:328",
+                      "name": "分类文字 4",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1675,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2:329",
+                  "name": "分类标签 5",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1731,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:330",
+                      "name": "分类文字 5",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1733,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2:343",
+          "name": "悬浮新建",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1732,
+            "y": 560,
+            "width": 52,
+            "height": 52
+          },
+          "clipsContent": true,
+          "problems": {
+            "warning": [
+              "overlaps with \"食录卡片 2\" (2:307)",
+              "overlaps with \"加号文字\" (2:344)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"食录卡片 2\" (2:307)",
+              "relatedNodeId": "2:307",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"加号文字\" (2:344)",
+              "relatedNodeId": "2:344",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:344",
+          "name": "加号文字",
+          "type": "TEXT",
+          "bounds": {
+            "x": 1748,
+            "y": 566,
+            "width": 24,
+            "height": 41
+          },
+          "problems": {
+            "warning": [
+              "overlaps with \"食录卡片 2\" (2:307)",
+              "overlaps with \"悬浮新建\" (2:343)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"食录卡片 2\" (2:307)",
+              "relatedNodeId": "2:307",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"悬浮新建\" (2:343)",
+              "relatedNodeId": "2:343",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "2:345",
+          "name": "底部功能导航",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1425,
+            "y": 740,
+            "width": 375,
+            "height": 72
+          },
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "2:346",
+              "name": "Tab 今日",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1425,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:347",
+                  "name": "图标 今日",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1446.25,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "2:349",
+                  "name": "标签 今日",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1425,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:350",
+              "name": "Tab Todo",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1487.5,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:351",
+                  "name": "图标 Todo",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1508.75,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "2:354",
+                  "name": "标签 Todo",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1487.5,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:355",
+              "name": "Tab 记账",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1550,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:356",
+                  "name": "图标 记账",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1571.25,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "2:359",
+                  "name": "标签 记账",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1550,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:360",
+              "name": "Tab 食录",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1612.5,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:361",
+                  "name": "图标 食录",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1633.75,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "2:364",
+                  "name": "标签 食录",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1612.5,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:365",
+              "name": "Tab 手账",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1675,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:366",
+                  "name": "图标 手账",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1696.25,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "2:370",
+                  "name": "标签 手账",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1675,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "2:371",
+              "name": "Tab 统计",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1737.5,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "2:372",
+                  "name": "图标 统计",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1758.75,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "2:374",
+                  "name": "标签 统计",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 1737.5,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8:1",
+          "name": "自定义合集栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 1425,
+            "y": 624,
+            "width": 375,
+            "height": 116
+          },
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "2:315",
+              "name": "分割线",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1425,
+                "y": 624,
+                "width": 375,
+                "height": 1
+              },
+              "clipsContent": true
+            },
+            {
+              "id": "2:331",
+              "name": "合集标题",
+              "type": "TEXT",
+              "bounds": {
+                "x": 1441,
+                "y": 632,
+                "width": 180,
+                "height": 16
+              }
+            },
+            {
+              "id": "2:332",
+              "name": "管理合集",
+              "type": "TEXT",
+              "bounds": {
+                "x": 1730,
+                "y": 632,
+                "width": 54,
+                "height": 16
+              }
+            },
+            {
+              "id": "2:333",
+              "name": "合集行",
+              "type": "FRAME",
+              "bounds": {
+                "x": 1441,
+                "y": 654,
+                "width": 343,
+                "height": 34
+              },
+              "clipsContent": true,
+              "layoutMode": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "2:334",
+                  "name": "合集标签 0",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1441,
+                    "y": 654,
+                    "width": 78,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:335",
+                      "name": "合集文字 0",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1443,
+                        "y": 660,
+                        "width": 74,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2:336",
+                  "name": "合集标签 1",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1527,
+                    "y": 654,
+                    "width": 78,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:337",
+                      "name": "合集文字 1",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1529,
+                        "y": 660,
+                        "width": 74,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2:338",
+                  "name": "合集标签 2",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1613,
+                    "y": 654,
+                    "width": 78,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:339",
+                      "name": "合集文字 2",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1615,
+                        "y": 660,
+                        "width": 74,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "2:340",
+                  "name": "合集标签 3",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 1699,
+                    "y": 654,
+                    "width": 78,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "2:341",
+                      "name": "合集文字 3",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 1701,
+                        "y": 660,
+                        "width": 74,
+                        "height": 16
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "2:342",
+              "name": "说明",
+              "type": "TEXT",
+              "bounds": {
+                "x": 1441,
+                "y": 696,
+                "width": 343,
+                "height": 14
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "id": "8:2",
+      "name": "04b 食录 自制谱",
+      "type": "FRAME",
+      "bounds": {
+        "x": 3245,
+        "y": 0,
+        "width": 375,
+        "height": 812
+      },
+      "clipsContent": true,
+      "children": [
+        {
+          "id": "8:3",
+          "name": "状态栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3245,
+            "y": 0,
+            "width": 375,
+            "height": 40
+          },
+          "clipsContent": true,
+          "problems": {
+            "warning": [
+              "overlaps with \"时间\" (8:4)",
+              "overlaps with \"信号\" (8:5)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"时间\" (8:4)",
+              "relatedNodeId": "8:4",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"信号\" (8:5)",
+              "relatedNodeId": "8:5",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:4",
+          "name": "时间",
+          "type": "TEXT",
+          "bounds": {
+            "x": 3269,
+            "y": 12,
+            "width": 60,
+            "height": 19
+          },
+          "problems": {
+            "warning": [
+              "overlaps with \"状态栏\" (8:3)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"状态栏\" (8:3)",
+              "relatedNodeId": "8:3",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:5",
+          "name": "信号",
+          "type": "TEXT",
+          "bounds": {
+            "x": 3545,
+            "y": 12,
+            "width": 50,
+            "height": 17
+          },
+          "problems": {
+            "warning": [
+              "overlaps with \"状态栏\" (8:3)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"状态栏\" (8:3)",
+              "relatedNodeId": "8:3",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:6",
+          "name": "顶栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3245,
+            "y": 40,
+            "width": 375,
+            "height": 52
+          },
+          "clipsContent": true,
+          "problems": {
+            "warning": [
+              "overlaps with \"品牌\" (8:7)",
+              "overlaps with \"右上角内容切换\" (8:8)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"品牌\" (8:7)",
+              "relatedNodeId": "8:7",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"右上角内容切换\" (8:8)",
+              "relatedNodeId": "8:8",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:7",
+          "name": "品牌",
+          "type": "TEXT",
+          "bounds": {
+            "x": 3261,
+            "y": 53,
+            "width": 100,
+            "height": 28
+          },
+          "problems": {
+            "warning": [
+              "overlaps with \"顶栏\" (8:6)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"顶栏\" (8:6)",
+              "relatedNodeId": "8:6",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:8",
+          "name": "右上角内容切换",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3435,
+            "y": 48,
+            "width": 169,
+            "height": 36
+          },
+          "clipsContent": true,
+          "layoutMode": "HORIZONTAL",
+          "children": [
+            {
+              "id": "8:18",
+              "name": "探店记未选",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3438.5,
+                "y": 51,
+                "width": 80,
+                "height": 30
+              },
+              "clipsContent": true,
+              "layoutMode": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "8:42",
+                  "name": "探店记文字",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3438.5,
+                    "y": 57.5,
+                    "width": 80,
+                    "height": 17
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:19",
+              "name": "自制谱选中",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3520.5,
+                "y": 51,
+                "width": 80,
+                "height": 30
+              },
+              "clipsContent": true,
+              "layoutMode": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "8:43",
+                  "name": "自制谱文字",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3520.5,
+                    "y": 57.5,
+                    "width": 80,
+                    "height": 17
+                  }
+                }
+              ]
+            }
+          ],
+          "problems": {
+            "warning": [
+              "overlaps with \"顶栏\" (8:6)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"顶栏\" (8:6)",
+              "relatedNodeId": "8:6",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:9",
+          "name": "置顶搜索栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3245,
+            "y": 152,
+            "width": 375,
+            "height": 52
+          },
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "8:20",
+              "name": "搜索框",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 159,
+                "width": 343,
+                "height": 38
+              },
+              "clipsContent": true,
+              "problems": {
+                "warning": [
+                  "overlaps with \"搜索占位\" (8:21)"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "SIBLING_OVERLAP",
+                  "message": "overlaps with \"搜索占位\" (8:21)",
+                  "relatedNodeId": "8:21",
+                  "severity": "warning"
+                }
+              ]
+            },
+            {
+              "id": "8:21",
+              "name": "搜索占位",
+              "type": "TEXT",
+              "bounds": {
+                "x": 3277,
+                "y": 168,
+                "width": 240,
+                "height": 19
+              },
+              "problems": {
+                "warning": [
+                  "overlaps with \"搜索框\" (8:20)"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "SIBLING_OVERLAP",
+                  "message": "overlaps with \"搜索框\" (8:20)",
+                  "relatedNodeId": "8:20",
+                  "severity": "warning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8:10",
+          "name": "食录卡片 0",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3261,
+            "y": 212,
+            "width": 343,
+            "height": 130
+          },
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "8:22",
+              "name": "封面 0",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 212,
+                "width": 343,
+                "height": 52
+              },
+              "clipsContent": true,
+              "problems": {
+                "warning": [
+                  "large empty region at 3333,212 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "LARGE_EMPTY_AREA",
+                  "message": "large empty region at 3333,212 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect",
+                  "detail": {
+                    "localBounds": {
+                      "x": 72,
+                      "y": 0,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "absoluteBounds": {
+                      "x": 3333,
+                      "y": 212,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "areaRatio": 0.7900874614715576,
+                    "cause": "OversizedContainer"
+                  },
+                  "severity": "warning"
+                }
+              ],
+              "children": [
+                {
+                  "id": "8:44",
+                  "name": "分类角标 0",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 222,
+                    "width": 60,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:23",
+              "name": "信息 0",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 264,
+                "width": 343,
+                "height": 78
+              },
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:45",
+                  "name": "标题 0",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 276,
+                    "width": 310,
+                    "height": 20
+                  }
+                },
+                {
+                  "id": "8:46",
+                  "name": "时间地点 0",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 299,
+                    "width": 310,
+                    "height": 14
+                  }
+                },
+                {
+                  "id": "8:47",
+                  "name": "心情合集 0",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 316,
+                    "width": 310,
+                    "height": 14
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8:11",
+          "name": "食录卡片 1",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3261,
+            "y": 350,
+            "width": 343,
+            "height": 130
+          },
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "8:24",
+              "name": "封面 1",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 350,
+                "width": 343,
+                "height": 52
+              },
+              "clipsContent": true,
+              "problems": {
+                "warning": [
+                  "large empty region at 3333,350 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "LARGE_EMPTY_AREA",
+                  "message": "large empty region at 3333,350 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect",
+                  "detail": {
+                    "localBounds": {
+                      "x": 72,
+                      "y": 0,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "absoluteBounds": {
+                      "x": 3333,
+                      "y": 350,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "areaRatio": 0.7900874614715576,
+                    "cause": "OversizedContainer"
+                  },
+                  "severity": "warning"
+                }
+              ],
+              "children": [
+                {
+                  "id": "8:48",
+                  "name": "分类角标 1",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 360,
+                    "width": 60,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:25",
+              "name": "信息 1",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 402,
+                "width": 343,
+                "height": 78
+              },
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:49",
+                  "name": "标题 1",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 414,
+                    "width": 310,
+                    "height": 20
+                  }
+                },
+                {
+                  "id": "8:50",
+                  "name": "时间地点 1",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 437,
+                    "width": 310,
+                    "height": 14
+                  }
+                },
+                {
+                  "id": "8:51",
+                  "name": "心情合集 1",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 454,
+                    "width": 310,
+                    "height": 14
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8:12",
+          "name": "食录卡片 2",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3261,
+            "y": 488,
+            "width": 343,
+            "height": 130
+          },
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "8:26",
+              "name": "封面 2",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 488,
+                "width": 343,
+                "height": 52
+              },
+              "clipsContent": true,
+              "problems": {
+                "warning": [
+                  "large empty region at 3333,488 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect"
+                ]
+              },
+              "problemDetails": [
+                {
+                  "code": "LARGE_EMPTY_AREA",
+                  "message": "large empty region at 3333,488 271x52 (79% of container); container sizing is probably larger than its content. This is a candidate finding: verify the screenshot and layout intent before treating it as a defect",
+                  "detail": {
+                    "localBounds": {
+                      "x": 72,
+                      "y": 0,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "absoluteBounds": {
+                      "x": 3333,
+                      "y": 488,
+                      "width": 271,
+                      "height": 52
+                    },
+                    "areaRatio": 0.7900874614715576,
+                    "cause": "OversizedContainer"
+                  },
+                  "severity": "warning"
+                }
+              ],
+              "children": [
+                {
+                  "id": "8:52",
+                  "name": "分类角标 2",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 498,
+                    "width": 60,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:27",
+              "name": "信息 2",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 540,
+                "width": 343,
+                "height": 78
+              },
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:53",
+                  "name": "标题 2",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 552,
+                    "width": 310,
+                    "height": 20
+                  }
+                },
+                {
+                  "id": "8:54",
+                  "name": "时间地点 2",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 575,
+                    "width": 310,
+                    "height": 14
+                  }
+                },
+                {
+                  "id": "8:55",
+                  "name": "心情合集 2",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3273,
+                    "y": 592,
+                    "width": 310,
+                    "height": 14
+                  }
+                }
+              ]
+            }
+          ],
+          "problems": {
+            "warning": [
+              "overlaps with \"悬浮新建\" (8:14)",
+              "overlaps with \"加号文字\" (8:15)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"悬浮新建\" (8:14)",
+              "relatedNodeId": "8:14",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"加号文字\" (8:15)",
+              "relatedNodeId": "8:15",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:13",
+          "name": "置顶分类栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3245,
+            "y": 92,
+            "width": 375,
+            "height": 60
+          },
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "8:28",
+              "name": "分类标题",
+              "type": "TEXT",
+              "bounds": {
+                "x": 3261,
+                "y": 98,
+                "width": 180,
+                "height": 16
+              }
+            },
+            {
+              "id": "8:29",
+              "name": "新建分类",
+              "type": "TEXT",
+              "bounds": {
+                "x": 3510,
+                "y": 98,
+                "width": 94,
+                "height": 16
+              }
+            },
+            {
+              "id": "8:30",
+              "name": "分类行",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 118,
+                "width": 343,
+                "height": 34
+              },
+              "clipsContent": true,
+              "layoutMode": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "8:56",
+                  "name": "分类标签 0",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3261,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:78",
+                      "name": "分类文字 0",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3263,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "8:57",
+                  "name": "分类标签 1",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3319,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:79",
+                      "name": "分类文字 1",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3321,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "8:58",
+                  "name": "分类标签 2",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3377,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:80",
+                      "name": "分类文字 2",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3379,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "8:59",
+                  "name": "分类标签 3",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3435,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:81",
+                      "name": "分类文字 3",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3437,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "8:60",
+                  "name": "分类标签 4",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3493,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:82",
+                      "name": "分类文字 4",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3495,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "8:61",
+                  "name": "分类标签 5",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3551,
+                    "y": 118,
+                    "width": 52,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:83",
+                      "name": "分类文字 5",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3553,
+                        "y": 124,
+                        "width": 48,
+                        "height": 16
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8:14",
+          "name": "悬浮新建",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3552,
+            "y": 560,
+            "width": 52,
+            "height": 52
+          },
+          "clipsContent": true,
+          "problems": {
+            "warning": [
+              "overlaps with \"食录卡片 2\" (8:12)",
+              "overlaps with \"加号文字\" (8:15)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"食录卡片 2\" (8:12)",
+              "relatedNodeId": "8:12",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"加号文字\" (8:15)",
+              "relatedNodeId": "8:15",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:15",
+          "name": "加号文字",
+          "type": "TEXT",
+          "bounds": {
+            "x": 3568,
+            "y": 566,
+            "width": 24,
+            "height": 41
+          },
+          "problems": {
+            "warning": [
+              "overlaps with \"食录卡片 2\" (8:12)",
+              "overlaps with \"悬浮新建\" (8:14)"
+            ]
+          },
+          "problemDetails": [
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"食录卡片 2\" (8:12)",
+              "relatedNodeId": "8:12",
+              "severity": "warning"
+            },
+            {
+              "code": "SIBLING_OVERLAP",
+              "message": "overlaps with \"悬浮新建\" (8:14)",
+              "relatedNodeId": "8:14",
+              "severity": "warning"
+            }
+          ]
+        },
+        {
+          "id": "8:16",
+          "name": "底部功能导航",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3245,
+            "y": 740,
+            "width": 375,
+            "height": 72
+          },
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "8:31",
+              "name": "Tab 今日",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3245,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:62",
+                  "name": "图标 今日",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3266.25,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "8:63",
+                  "name": "标签 今日",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3245,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:32",
+              "name": "Tab Todo",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3307.5,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:64",
+                  "name": "图标 Todo",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3328.75,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "8:65",
+                  "name": "标签 Todo",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3307.5,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:33",
+              "name": "Tab 记账",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3370,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:66",
+                  "name": "图标 记账",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3391.25,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "8:67",
+                  "name": "标签 记账",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3370,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:34",
+              "name": "Tab 食录",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3432.5,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:68",
+                  "name": "图标 食录",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3453.75,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "8:69",
+                  "name": "标签 食录",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3432.5,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:35",
+              "name": "Tab 手账",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3495,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:70",
+                  "name": "图标 手账",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3516.25,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "8:71",
+                  "name": "标签 手账",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3495,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            },
+            {
+              "id": "8:36",
+              "name": "Tab 统计",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3557.5,
+                "y": 748,
+                "width": 62.5,
+                "height": 52
+              },
+              "clipsContent": true,
+              "layoutMode": "VERTICAL",
+              "children": [
+                {
+                  "id": "8:72",
+                  "name": "图标 统计",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3578.75,
+                    "y": 748,
+                    "width": 20,
+                    "height": 20
+                  },
+                  "clipsContent": true
+                },
+                {
+                  "id": "8:73",
+                  "name": "标签 统计",
+                  "type": "TEXT",
+                  "bounds": {
+                    "x": 3557.5,
+                    "y": 771,
+                    "width": 62.5,
+                    "height": 14
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8:17",
+          "name": "自定义合集栏",
+          "type": "FRAME",
+          "bounds": {
+            "x": 3245,
+            "y": 624,
+            "width": 375,
+            "height": 116
+          },
+          "clipsContent": true,
+          "children": [
+            {
+              "id": "8:37",
+              "name": "分割线",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3245,
+                "y": 624,
+                "width": 375,
+                "height": 1
+              },
+              "clipsContent": true
+            },
+            {
+              "id": "8:38",
+              "name": "合集标题",
+              "type": "TEXT",
+              "bounds": {
+                "x": 3261,
+                "y": 632,
+                "width": 180,
+                "height": 16
+              }
+            },
+            {
+              "id": "8:39",
+              "name": "管理合集",
+              "type": "TEXT",
+              "bounds": {
+                "x": 3550,
+                "y": 632,
+                "width": 54,
+                "height": 16
+              }
+            },
+            {
+              "id": "8:40",
+              "name": "合集行",
+              "type": "FRAME",
+              "bounds": {
+                "x": 3261,
+                "y": 654,
+                "width": 343,
+                "height": 34
+              },
+              "clipsContent": true,
+              "layoutMode": "HORIZONTAL",
+              "children": [
+                {
+                  "id": "8:74",
+                  "name": "合集标签 0",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3261,
+                    "y": 654,
+                    "width": 78,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:95",
+                      "name": "合集文字 0",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3263,
+                        "y": 660,
+                        "width": 74,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "8:75",
+                  "name": "合集标签 1",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3347,
+                    "y": 654,
+                    "width": 78,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:96",
+                      "name": "合集文字 1",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3349,
+                        "y": 660,
+                        "width": 74,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "8:76",
+                  "name": "合集标签 2",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3433,
+                    "y": 654,
+                    "width": 78,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:97",
+                      "name": "合集文字 2",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3435,
+                        "y": 660,
+                        "width": 74,
+                        "height": 16
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "8:77",
+                  "name": "合集标签 3",
+                  "type": "FRAME",
+                  "bounds": {
+                    "x": 3519,
+                    "y": 654,
+                    "width": 78,
+                    "height": 28
+                  },
+                  "clipsContent": true,
+                  "layoutMode": "HORIZONTAL",
+                  "children": [
+                    {
+                      "id": "8:98",
+                      "name": "合集文字 3",
+                      "type": "TEXT",
+                      "bounds": {
+                        "x": 3521,
+                        "y": 660,
+                        "width": 74,
+                        "height": 16
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "8:41",
+              "name": "说明",
+              "type": "TEXT",
+              "bounds": {
+                "x": 3261,
+                "y": 696,
+                "width": 343,
+                "height": 14
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+]

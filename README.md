@@ -75,7 +75,18 @@ momoji/
 ├─ assets/svg/         # 49 个从设计稿导出的矢量图标
 ├─ design/             # 设计稿导出图（6 张主屏参考）
 ├─ tools/              # 生成与校验脚本
-└─ docs/               # 产品方案、数据模型、路线图
+├─ docs/               # 产品方案、数据模型、路线图
+└─ .workbuddy/_extract/ # 画布导出数据（节点树与布局，用于重新生成应用）
+```
+
+## 从画布重新生成应用
+
+`index.html` 由 Ardot 画布的节点树与布局数据自动生成，改设计稿后可一键重建：
+
+```bash
+python tools/generate_app.py     # 读取 .workbuddy/_extract/，输出 index.html
+python tools/render_check.py     # 用无头浏览器渲染全部屏幕做视觉回归
+python tools/make_icons.py       # 重新生成 PWA 图标
 ```
 
 ## 技术说明

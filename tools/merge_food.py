@@ -2,7 +2,7 @@
 """Merge updated food screens (2:279 + 8:2) into extracted canvas data."""
 import json, os
 
-EXT = r"D:/workbuddy/2026-06-26-12-28-54/.workbuddy/_extract"
+EXT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".workbuddy", "_extract")
 
 def load_lines(name):
     return [l for l in open(os.path.join(EXT, name), encoding="utf-8").read().splitlines() if l.strip()]

@@ -1,10 +1,20 @@
 # -*- coding: utf-8 -*-
-"""Generate a pixel-faithful single-HTML app from Ardot canvas node trees + layout bounds."""
+"""Generate a pixel-faithful single-HTML app from Ardot canvas node trees + layout bounds.
+
+用法：
+    python tools/generate_app.py
+
+依赖：
+    .workbuddy/_extract/  —— 画布节点树与布局数据（由 Ardot 导出）
+输出：
+    index.html            —— 应用本体
+"""
 import json, os, html, re
 
-BASE = r"D:/workbuddy/2026-06-26-12-28-54"
+# 仓库根目录（tools/ 的上一级），可在任意机器上运行
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXT = os.path.join(BASE, ".workbuddy", "_extract")
-OUT = os.path.join(BASE, "momoji_app", "index.html")
+OUT = os.path.join(BASE, "index.html")
 
 # ---------- Load canvas trees ----------
 trees = {}
@@ -490,6 +500,14 @@ doc = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#E8A8B8">
+<meta name="description" content="momoji · 今日、Todo、记账、食录、手账、统计，一个人的生活管理台账">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="momoji">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
 <title>momoji</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
@@ -726,6 +744,13 @@ fit();
 document.querySelectorAll('[data-colside]').forEach(s => updateColSide(s.closest('.screen')));
 const init = location.hash.replace('#/', '');
 go(byId[init] ? init : '2:3', false);
+
+// 离线支持：注册 Service Worker（file:// 打开时忽略）
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  });
+}
 </script>
 </body>
 </html>

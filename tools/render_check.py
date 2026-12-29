@@ -2,9 +2,9 @@
 import os, subprocess, sys
 from PIL import Image, ImageDraw
 
-BASE = r"D:/workbuddy/2026-06-26-12-28-54"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXT = os.path.join(BASE, ".workbuddy", "_extract")
-APP = os.path.join(BASE, "momoji_app")
+APP = BASE
 EDGE = r"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"
 OUT = os.path.join(EXT, "check")
 os.makedirs(OUT, exist_ok=True)

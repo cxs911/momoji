@@ -1,12 +1,12 @@
-import json, os, urllib.request
+import os, json, os, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-BASE = r"D:/workbuddy/2026-06-26-12-28-54/momoji_app"
+BASE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "svg")
 OUT = os.path.join(BASE, "assets", "svg")
 os.makedirs(OUT, exist_ok=True)
 
 pairs = []
-for line in open(r"D:/workbuddy/2026-06-26-12-28-54/.workbuddy/_extract/svg_urls.txt", encoding="utf-8"):
+for line in open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".workbuddy", "_extract", "svg_urls.txt"), encoding="utf-8"):
     line = line.strip()
     if not line:
         continue
@@ -28,7 +28,7 @@ with ThreadPoolExecutor(max_workers=8) as ex:
     res = list(ex.map(fetch, pairs))
 
 svg_map = {nid: rel for nid, rel, _ in res}
-with open(r"D:/workbuddy/2026-06-26-12-28-54/.workbuddy/_extract/svg_map.json", "w", encoding="utf-8") as f:
+with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".workbuddy", "_extract", "svg_map.json"), "w", encoding="utf-8") as f:
     json.dump(svg_map, f, ensure_ascii=False, indent=2)
 
 print("downloaded", len(res), "total bytes", sum(x[2] for x in res))
