@@ -1,0 +1,22 @@
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+
+# 临时截图与渲染校验产物
+_shot_*.png
+_s[0-9].png
+*.tmp.html
+_check.js
+.workbuddy/_extract/check/
+.workbuddy/_extract/ref/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
